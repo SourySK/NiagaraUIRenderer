@@ -12,6 +12,7 @@
 #include "Materials/MaterialExpressionParticleColor.h"
 #include "IContentBrowserSingleton.h"
 #include "Framework/MultiBox/MultiBoxBuilder.h"
+#include "Runtime/Launch/Resources/Version.h"
 
 #if ENGINE_MINOR_VERSION >= 2
 #include "MaterialDomain.h"

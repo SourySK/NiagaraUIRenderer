@@ -7,6 +7,7 @@
 #include "NiagaraSpriteRendererProperties.h"
 #include "NiagaraSystemInstanceController.h"
 #include "SNiagaraUISystemWidget.h"
+#include "Runtime/Launch/Resources/Version.h"
 
 
 DECLARE_STATS_GROUP(TEXT("NiagaraUI"), STATGROUP_NiagaraUI, STATCAT_Advanced);
